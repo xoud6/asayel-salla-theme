@@ -1,0 +1,5 @@
+<section component-id="{{ componentId }}" class="s-block as-hero">
+  {% if component.image %}<img src="{{ component.image }}" alt="{{ component.title }}">{% endif %}
+  <div class="as-copy"><h2>{{ component.title }}</h2><p>{{ component.text }}</p>
+  {% if component.button %}<a class="as-btn" href="{{ component.url }}">{{ component.button }}</a>{% endif %}</div>
+</section>

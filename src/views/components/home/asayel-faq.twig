@@ -1,0 +1,4 @@
+<section component-id="{{ componentId }}" class="s-block as-faq container">
+  <h2>الأسئلة الشائعة</h2>
+  {% for item in component.items %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>{% endfor %}
+</section>
